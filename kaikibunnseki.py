@@ -58,6 +58,7 @@ def drawScatter(x,y,xlabel,ylabel,data_name,plot_labels = None):
 
     plt.show()
 
+#b1を計算する関数
 def getb1(x,y):
     # x,yは同じ長さの1次元配列であるとする
     n = x.shape[0]
@@ -67,6 +68,7 @@ def getb1(x,y):
 
     return b1
 
+#b0を計算する関数
 def getb0(x,y,b1):
     # x,yは同じ長さの1次元配列であるとする
     n = x.shape[0]
@@ -76,6 +78,7 @@ def getb0(x,y,b1):
 
     return b0
 
+#寄与率R^2を計算する関数
 def getR2(x,y,b0,b1):
     # x,yは同じ長さの1次元配列であるとする
     n = x.shape[0]
@@ -88,6 +91,7 @@ def getR2(x,y,b0,b1):
 
     return R2
 
+# 自由度調整済み寄与率R^2を計算する関数
 def getfreeR2(x,y,b0,b1):
     # x,yは同じ長さの1次元配列であるとする
     n = x.shape[0]
@@ -100,6 +104,7 @@ def getfreeR2(x,y,b0,b1):
 
     return freeR2    
 
+#Veを計算する関数
 def getVe(x,y,b0,b1):
     # x,yは同じ長さの1次元配列であるとする
     n = x.shape[0]
@@ -109,6 +114,7 @@ def getVe(x,y,b0,b1):
 
     return Ve
 
+#テコ比を計算する関数
 def gettekohi(x,y,b0,b1):
     # x,yは同じ長さの1次元配列であるとする
     n = x.shape[0]
@@ -119,6 +125,7 @@ def gettekohi(x,y,b0,b1):
     return tekohi
 
 def SSShow(x, y, b0, b1):
+    # x,yは同じ長さの1次元配列であるとする
     t0, t1 = stats.t.interval(0.95, 8) # 区間の開始と終了の値を得る
 
     for i in range(len(y)):
